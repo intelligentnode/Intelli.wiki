@@ -69,26 +69,26 @@ task1 = Task(
     log=True
 )
 
-task3 = Task(
+task2 = Task(
     TextTaskInput("Generate the website description and theme details from the requirements"),
     ux_designer_openai,
     log=True
 )
 
-task4 = Task(
+task3 = Task(
     TextTaskInput("Generate short image description for image model"),
     image_desc_creator_openai,
     log=True
 )
 
-task5 = Task(
+task4 = Task(
     TextTaskInput("Design logo from the description"),
     image_processor,
     log=True,
     exclude=True
 )
 
-task6 = Task(
+task5 = Task(
     TextTaskInput("Generate code based on combined tasks"),
     text_generator_gemini,
     log=True
@@ -109,16 +109,16 @@ async def main():
     flow = Flow(
         tasks={
             "task1": task1,
+            "task2": task2,
             "task3": task3,
             "task4": task4,
             "task5": task5,
-            "task6": task6,
         },
         map_paths={
-            "task1": ["task3", "task6"],
-            "task3": ["task4", "task6"],
-            "task4": ["task5"],
-            "task6": [],
+            "task1": ["task2", "task5"],
+            "task2": ["task3", "task5"],
+            "task3": ["task4"],
+            "task5": [],
         },
         log=True
     )
