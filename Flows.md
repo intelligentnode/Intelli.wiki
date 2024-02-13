@@ -1,6 +1,6 @@
 # Building an Asynchronous Flow 
 
-This guide is designed to help developers streamline their workflows when dealing with AI-driven tasks or any operations that benefit from asynchronous execution. Whether you're orchestrating AI model inference, handling I/O bound operations, or working with web services, `intelli` offers a flexible approach to manage and execute tasks efficiently.
+This guide is designed to help developers streamline their workflows when dealing with AI-driven tasks or any operations that benefit from asynchronous execution. Whether you're orchestrating AI model inference, handling I/O bound operations, or working with web services, `intelli` offers a flexible approach to manage and execute tasks efficiently using the graph theory.
 
 ## Getting Started
 
