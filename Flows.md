@@ -130,6 +130,12 @@ if __name__ == "__main__":
     asyncio.run(main())
 ```
 
+You can generate a visual image for the graph:
+```python
+flow.generate_graph_img(name='content_flow_graph', save_path='../temp')
+```
+
+
 ### Conclusion
 
 This quick guide introduces the basic components and steps to automate workflows with `intelli`. By leveraging asynchronous execution, `intelli` helps optimize operations that involve external APIs, I/O tasks, or lengthy computations, making it ideal for projects related to AI, web scraping, data processing, and more.
